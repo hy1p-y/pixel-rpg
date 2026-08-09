@@ -1,0 +1,117 @@
+[gd_scene load_steps=24 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/units/enemy/enemy_idle.png" id="2_idle"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/units/enemy/enemy_run.png" id="3_run"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/units/enemy/enemy_attack.png" id="4_attack"]
+
+[sub_resource type="AtlasTexture" id="Atlas_ei_0"]
+atlas = ExtResource("2_idle")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ei_1"]
+atlas = ExtResource("2_idle")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ei_2"]
+atlas = ExtResource("2_idle")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ei_3"]
+atlas = ExtResource("2_idle")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ei_4"]
+atlas = ExtResource("2_idle")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ei_5"]
+atlas = ExtResource("2_idle")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ei_6"]
+atlas = ExtResource("2_idle")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ei_7"]
+atlas = ExtResource("2_idle")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_er_0"]
+atlas = ExtResource("3_run")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_er_1"]
+atlas = ExtResource("3_run")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_er_2"]
+atlas = ExtResource("3_run")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_er_3"]
+atlas = ExtResource("3_run")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_er_4"]
+atlas = ExtResource("3_run")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_er_5"]
+atlas = ExtResource("3_run")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ea_0"]
+atlas = ExtResource("4_attack")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ea_1"]
+atlas = ExtResource("4_attack")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ea_2"]
+atlas = ExtResource("4_attack")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ea_3"]
+atlas = ExtResource("4_attack")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_main"]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_ei_0")}, {"duration": 1.0, "texture": SubResource("Atlas_ei_1")}, {"duration": 1.0, "texture": SubResource("Atlas_ei_2")}, {"duration": 1.0, "texture": SubResource("Atlas_ei_3")}, {"duration": 1.0, "texture": SubResource("Atlas_ei_4")}, {"duration": 1.0, "texture": SubResource("Atlas_ei_5")}, {"duration": 1.0, "texture": SubResource("Atlas_ei_6")}, {"duration": 1.0, "texture": SubResource("Atlas_ei_7")}],
+"loop": true,
+"name": &"idle",
+"speed": 7.000
+},
+{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_er_0")}, {"duration": 1.0, "texture": SubResource("Atlas_er_1")}, {"duration": 1.0, "texture": SubResource("Atlas_er_2")}, {"duration": 1.0, "texture": SubResource("Atlas_er_3")}, {"duration": 1.0, "texture": SubResource("Atlas_er_4")}, {"duration": 1.0, "texture": SubResource("Atlas_er_5")}],
+"loop": true,
+"name": &"run",
+"speed": 10.000
+},
+{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_ea_0")}, {"duration": 1.0, "texture": SubResource("Atlas_ea_1")}, {"duration": 1.0, "texture": SubResource("Atlas_ea_2")}, {"duration": 1.0, "texture": SubResource("Atlas_ea_3")}],
+"loop": false,
+"name": &"attack",
+"speed": 8.000
+}]
+
+[sub_resource type="CapsuleShape2D" id="Capsule_enemy"]
+radius = 18.0
+height = 38.0
+
+[node name="Enemy" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_script")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -41)
+sprite_frames = SubResource("SpriteFrames_main")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -19)
+shape = SubResource("Capsule_enemy")

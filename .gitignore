@@ -1,0 +1,22 @@
+# Godot generated files
+.godot/
+
+# Export/build output
+build/
+builds/
+export/
+
+# Credentials
+export_credentials.cfg
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+*.tmp
+*.temp

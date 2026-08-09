@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/full_pack/Terrain/Resources/Meat/Meat Resource/Meat Resource.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/map_prop_decor.gd" id="2_sort"]
+
+[node name="MeatResource" type="Node2D"]
+script = ExtResource("2_sort")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")

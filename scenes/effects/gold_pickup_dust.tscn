@@ -1,0 +1,52 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://scripts/one_shot_fx.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/effects/dust_01.png" id="2_tex"]
+
+[sub_resource type="AtlasTexture" id="Atlas_fx_0"]
+atlas = ExtResource("2_tex")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="Atlas_fx_1"]
+atlas = ExtResource("2_tex")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="Atlas_fx_2"]
+atlas = ExtResource("2_tex")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="Atlas_fx_3"]
+atlas = ExtResource("2_tex")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="Atlas_fx_4"]
+atlas = ExtResource("2_tex")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="Atlas_fx_5"]
+atlas = ExtResource("2_tex")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="Atlas_fx_6"]
+atlas = ExtResource("2_tex")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="Atlas_fx_7"]
+atlas = ExtResource("2_tex")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_main"]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_fx_0")}, {"duration": 1.0, "texture": SubResource("Atlas_fx_1")}, {"duration": 1.0, "texture": SubResource("Atlas_fx_2")}, {"duration": 1.0, "texture": SubResource("Atlas_fx_3")}, {"duration": 1.0, "texture": SubResource("Atlas_fx_4")}, {"duration": 1.0, "texture": SubResource("Atlas_fx_5")}, {"duration": 1.0, "texture": SubResource("Atlas_fx_6")}, {"duration": 1.0, "texture": SubResource("Atlas_fx_7")}],
+"loop": false,
+"name": &"play",
+"speed": 14.000
+}]
+
+[node name="OneShotFX" type="AnimatedSprite2D"]
+z_index = 3000
+modulate = Color(1, 0.84, 0.32, 1)
+sprite_frames = SubResource("SpriteFrames_main")
+animation = &"play"
+autoplay = "play"
+script = ExtResource("1_script")

@@ -1,0 +1,51 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/full_pack/Particle FX/Explosion_01.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/one_shot_fx.gd" id="2_script"]
+
+[sub_resource type="AtlasTexture" id="Atlas_ex_0"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ex_1"]
+atlas = ExtResource("1_tex")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ex_2"]
+atlas = ExtResource("1_tex")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ex_3"]
+atlas = ExtResource("1_tex")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ex_4"]
+atlas = ExtResource("1_tex")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ex_5"]
+atlas = ExtResource("1_tex")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ex_6"]
+atlas = ExtResource("1_tex")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_ex_7"]
+atlas = ExtResource("1_tex")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="Frames"]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_ex_0")}, {"duration": 1.0, "texture": SubResource("Atlas_ex_1")}, {"duration": 1.0, "texture": SubResource("Atlas_ex_2")}, {"duration": 1.0, "texture": SubResource("Atlas_ex_3")}, {"duration": 1.0, "texture": SubResource("Atlas_ex_4")}, {"duration": 1.0, "texture": SubResource("Atlas_ex_5")}, {"duration": 1.0, "texture": SubResource("Atlas_ex_6")}, {"duration": 1.0, "texture": SubResource("Atlas_ex_7")}],
+"loop": false,
+"name": &"default",
+"speed": 14.0
+}]
+
+[node name="EnemyDeathFX" type="AnimatedSprite2D"]
+sprite_frames = SubResource("Frames")
+animation = &"default"
+autoplay = "default"
+scale = Vector2(0.7, 0.7)
+script = ExtResource("2_script")

@@ -1,0 +1,170 @@
+[gd_scene load_steps=34 format=3]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/units/player/player_idle.png" id="2_idle"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/units/player/player_run.png" id="3_run"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/units/player/player_idle_gold.png" id="4_idle_gold"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/units/player/player_run_gold.png" id="5_run_gold"]
+
+[sub_resource type="AtlasTexture" id="Atlas_pi_0"]
+atlas = ExtResource("2_idle")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pi_1"]
+atlas = ExtResource("2_idle")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pi_2"]
+atlas = ExtResource("2_idle")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pi_3"]
+atlas = ExtResource("2_idle")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pi_4"]
+atlas = ExtResource("2_idle")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pi_5"]
+atlas = ExtResource("2_idle")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pi_6"]
+atlas = ExtResource("2_idle")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pi_7"]
+atlas = ExtResource("2_idle")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pr_0"]
+atlas = ExtResource("3_run")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pr_1"]
+atlas = ExtResource("3_run")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pr_2"]
+atlas = ExtResource("3_run")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pr_3"]
+atlas = ExtResource("3_run")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pr_4"]
+atlas = ExtResource("3_run")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pr_5"]
+atlas = ExtResource("3_run")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pig_0"]
+atlas = ExtResource("4_idle_gold")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pig_1"]
+atlas = ExtResource("4_idle_gold")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pig_2"]
+atlas = ExtResource("4_idle_gold")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pig_3"]
+atlas = ExtResource("4_idle_gold")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pig_4"]
+atlas = ExtResource("4_idle_gold")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pig_5"]
+atlas = ExtResource("4_idle_gold")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pig_6"]
+atlas = ExtResource("4_idle_gold")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_pig_7"]
+atlas = ExtResource("4_idle_gold")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_prg_0"]
+atlas = ExtResource("5_run_gold")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_prg_1"]
+atlas = ExtResource("5_run_gold")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_prg_2"]
+atlas = ExtResource("5_run_gold")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_prg_3"]
+atlas = ExtResource("5_run_gold")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_prg_4"]
+atlas = ExtResource("5_run_gold")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Atlas_prg_5"]
+atlas = ExtResource("5_run_gold")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_main"]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_pi_0")}, {"duration": 1.0, "texture": SubResource("Atlas_pi_1")}, {"duration": 1.0, "texture": SubResource("Atlas_pi_2")}, {"duration": 1.0, "texture": SubResource("Atlas_pi_3")}, {"duration": 1.0, "texture": SubResource("Atlas_pi_4")}, {"duration": 1.0, "texture": SubResource("Atlas_pi_5")}, {"duration": 1.0, "texture": SubResource("Atlas_pi_6")}, {"duration": 1.0, "texture": SubResource("Atlas_pi_7")}],
+"loop": true,
+"name": &"idle",
+"speed": 7.000
+},
+{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_pr_0")}, {"duration": 1.0, "texture": SubResource("Atlas_pr_1")}, {"duration": 1.0, "texture": SubResource("Atlas_pr_2")}, {"duration": 1.0, "texture": SubResource("Atlas_pr_3")}, {"duration": 1.0, "texture": SubResource("Atlas_pr_4")}, {"duration": 1.0, "texture": SubResource("Atlas_pr_5")}],
+"loop": true,
+"name": &"run",
+"speed": 10.000
+},
+{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_pig_0")}, {"duration": 1.0, "texture": SubResource("Atlas_pig_1")}, {"duration": 1.0, "texture": SubResource("Atlas_pig_2")}, {"duration": 1.0, "texture": SubResource("Atlas_pig_3")}, {"duration": 1.0, "texture": SubResource("Atlas_pig_4")}, {"duration": 1.0, "texture": SubResource("Atlas_pig_5")}, {"duration": 1.0, "texture": SubResource("Atlas_pig_6")}, {"duration": 1.0, "texture": SubResource("Atlas_pig_7")}],
+"loop": true,
+"name": &"idle_gold",
+"speed": 7.000
+},
+{
+"frames": [{"duration": 1.0, "texture": SubResource("Atlas_prg_0")}, {"duration": 1.0, "texture": SubResource("Atlas_prg_1")}, {"duration": 1.0, "texture": SubResource("Atlas_prg_2")}, {"duration": 1.0, "texture": SubResource("Atlas_prg_3")}, {"duration": 1.0, "texture": SubResource("Atlas_prg_4")}, {"duration": 1.0, "texture": SubResource("Atlas_prg_5")}],
+"loop": true,
+"name": &"run_gold",
+"speed": 10.000
+}]
+
+[sub_resource type="CapsuleShape2D" id="Capsule_player"]
+radius = 18.0
+height = 38.0
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 1
+collision_mask = 2
+script = ExtResource("1_script")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -39)
+sprite_frames = SubResource("SpriteFrames_main")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -19)
+shape = SubResource("Capsule_player")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(0, -80)
+enabled = true
+position_smoothing_enabled = true
+position_smoothing_speed = 7.5

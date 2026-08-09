@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/environment/trees/tree3.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/map_prop_body.gd" id="2_script"]
+
+[sub_resource type="AtlasTexture" id="Atlas_tree"]
+atlas = ExtResource("1_tex")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="CircleShape2D" id="Tree_collision"]
+radius = 23.0
+
+[node name="Tree3" type="StaticBody2D"]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_script")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -74.0)
+texture = SubResource("Atlas_tree")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -23)
+shape = SubResource("Tree_collision")

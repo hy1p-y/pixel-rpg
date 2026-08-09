@@ -1,0 +1,74 @@
+[gd_scene load_steps=19 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/full_pack/Units/Blue Units/Pawn/Pawn_Idle.png" id="1_idle"]
+[ext_resource type="Texture2D" path="res://assets/tiny_swords/full_pack/Units/Blue Units/Pawn/Pawn_Run.png" id="2_run"]
+[ext_resource type="Script" path="res://scripts/map_prop_decor.gd" id="3_sort"]
+
+[sub_resource type="AtlasTexture" id="Idle_0"]
+atlas = ExtResource("1_idle")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Idle_1"]
+atlas = ExtResource("1_idle")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Idle_2"]
+atlas = ExtResource("1_idle")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Idle_3"]
+atlas = ExtResource("1_idle")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Idle_4"]
+atlas = ExtResource("1_idle")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Idle_5"]
+atlas = ExtResource("1_idle")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Idle_6"]
+atlas = ExtResource("1_idle")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Idle_7"]
+atlas = ExtResource("1_idle")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Run_0"]
+atlas = ExtResource("2_run")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Run_1"]
+atlas = ExtResource("2_run")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Run_2"]
+atlas = ExtResource("2_run")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Run_3"]
+atlas = ExtResource("2_run")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Run_4"]
+atlas = ExtResource("2_run")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="Run_5"]
+atlas = ExtResource("2_run")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="Frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": SubResource("Idle_0")}, {"duration": 1.0, "texture": SubResource("Idle_1")}, {"duration": 1.0, "texture": SubResource("Idle_2")}, {"duration": 1.0, "texture": SubResource("Idle_3")}, {"duration": 1.0, "texture": SubResource("Idle_4")}, {"duration": 1.0, "texture": SubResource("Idle_5")}, {"duration": 1.0, "texture": SubResource("Idle_6")}, {"duration": 1.0, "texture": SubResource("Idle_7")}], "loop": true, "name": &"idle", "speed": 7.0},
+{"frames": [{"duration": 1.0, "texture": SubResource("Run_0")}, {"duration": 1.0, "texture": SubResource("Run_1")}, {"duration": 1.0, "texture": SubResource("Run_2")}, {"duration": 1.0, "texture": SubResource("Run_3")}, {"duration": 1.0, "texture": SubResource("Run_4")}, {"duration": 1.0, "texture": SubResource("Run_5")}], "loop": true, "name": &"run", "speed": 10.0}]
+
+[node name="BluePawn" type="Node2D"]
+script = ExtResource("3_sort")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -39)
+sprite_frames = SubResource("Frames")
+animation = &"idle"
+autoplay = "idle"
